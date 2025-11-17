@@ -1,0 +1,18 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* Removed: overflow: hidden; -- This allows vertical scrolling */
+}
+
+/* Dashboard-specific scrolling fix */
+.login-card {
+    max-height: 90vh; /* Limit card height to 90% of viewport */
+    overflow-y: auto; /* Enable vertical scrolling inside the card */
+    overflow-x: hidden; /* Prevent horizontal scroll */
+}

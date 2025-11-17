@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventory Management - Login/Register</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Inline fix for input overflow */
+        .input-group input {
+            box-sizing: border-box; /* Prevents padding from causing overflow */
+            max-width: 100%; /* Ensures it doesn't exceed container */
+        }
+    </style>
+</head>
+<body>
+    <div class="overlay">
+        <div class="login-card">
+            <div class="logo">
+                <i class="fas fa-boxes"></i>
+                <h1>Inventory System</h1>
+            </div>
+            
+            <div class="form-toggle">
+                <button id="loginBtn" class="active"><i class="fas fa-sign-in-alt"></i> Login</button>
+                <button id="registerBtn"><i class="fas fa-user-plus"></i> Register Admin</button>
+            </div>
+            
+            <form id="authForm" action="login.php" method="POST">
+                <input type="hidden" name="action" id="action" value="login">
+                
+                <div class="input-group">
+                    <i class="fas fa-user"></i>
+                    <input type="text" id="username" name="username" placeholder="Username" required>
+                </div>
+                
+                <div class="input-group">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" id="password" name="password" placeholder="Password" required>
+                </div>
+                
+                <button type="submit" id="submitBtn" class="btn-submit">
+                    <i class="fas fa-arrow-right"></i> Login
+                </button>
+            </form>
+            
+            <div id="message"></div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
